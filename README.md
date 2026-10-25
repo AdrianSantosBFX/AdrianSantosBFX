@@ -26,7 +26,7 @@ My work connects software development with practical problems: exploring fiscal 
 | Project | What it does | Technologies |
 | --- | --- | --- |
 | [**Extrator SPED**](https://github.com/AdrianSantosBFX/extrator-sped) | Explores Brazilian EFD ICMS/IPI files with document, product and item queries, filters, and CSV, Excel and PDF exports. | Java · Swing |
-| [**Facilita.sig**](https://github.com/AdrianSantosBFX/facilita-sig) | Organizes company records and fiscal document review, with NF-e/NFS-e XML imports and local storage. | Java · Swing · SQLite · Maven |
+| [**Elevar Fiscal**](https://github.com/AdrianSantosBFX/facilita-sig) | Organizes company records and fiscal document review, with NF-e/NFS-e XML imports and local storage. | Java · Swing · SQLite · Maven |
 | [**GED Documental**](https://github.com/AdrianSantosBFX/ged-documental) | Recognizes PDF reports and organizes documents by registered company and reporting period, with company registration from CNPJ documents and a review workflow. | Java · PDFBox · JavaScript |
 
 ### Business operations
