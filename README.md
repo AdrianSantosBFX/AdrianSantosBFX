@@ -89,11 +89,6 @@ class Adrian:
 ## 📈 Estatísticas
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AdrianSantosBFX&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=A78BFA&icon_color=A78BFA&locale=pt-br" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdrianSantosBFX&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=A78BFA&locale=pt-br" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=AdrianSantosBFX&theme=tokyonight&hide_border=true&background=00000000&ring=A78BFA&fire=F38020&currStreakLabel=A78BFA&locale=pt_BR" />
 </p>
 
