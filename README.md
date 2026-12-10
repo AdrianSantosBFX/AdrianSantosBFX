@@ -12,7 +12,7 @@ Construo aplicações web e automações que substituem trabalho manual. Hoje tr
 Kanban com metas ligadas às tarefas (relação muitos-para-muitos), login OAuth com Google e GitHub e planos pagos. Backend serverless em Cloudflare Workers com banco SQL D1. Concebido, arquitetado e lançado por mim.
 *Código privado (produto comercial).*
 
-### [ThreadPulse](https://github.com/rutorin/threadpulse) · radar de intenção open source
+### [ThreadPulse](https://github.com/AdrianSantosBFX/threadpulse) · radar de intenção open source
 Em Python. Encontra no Bluesky pessoas pedindo ajuda (PT-BR/EN), filtra o ruído com um motor de pontuação explicável e envia alertas priorizados no Discord. SQLite para deduplicação, testes com pytest e execução agendada no GitHub Actions.
 
 ## Stack
